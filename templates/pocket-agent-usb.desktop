@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Pocket Agent USB
+GenericName=Portable USB AI Agent
+Comment=Zero-VRAM local AI agent running from USB (Qwen3.5-2B, CPU-only)
+Exec=foot --title="Pocket Agent USB" /path/to/your/usb/pocket-agent/start.sh
+Icon=utilities-terminal
+Terminal=false
+Categories=Development;
+Keywords=ai;agent;llm;usb;portable;
+StartupNotify=true

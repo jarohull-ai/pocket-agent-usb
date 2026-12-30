@@ -1,0 +1,8 @@
+bin/
+models/
+state/
+memory/MEMORY.md
+memory/INBOX.md
+*.gguf
+*.log
+.DS_Store
