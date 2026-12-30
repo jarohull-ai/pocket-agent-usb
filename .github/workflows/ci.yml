@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check bash syntax
+        run: |
+          bash -n start.sh
+          bash -n install-to-usb.sh
+          ./start.sh --help >/dev/null
+
+      - name: Validate YAML config template
+        run: |
+          python3 -c "import yaml; c=yaml.safe_load(open('templates/config.yaml')); assert [k for k,v in c['extensions'].items() if v.get('enabled')] == ['developer']"
+
+      - name: Validate desktop entry
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq desktop-file-utils
+          desktop-file-validate templates/pocket-agent-usb.desktop

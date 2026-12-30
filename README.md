@@ -1,5 +1,12 @@
 # Pocket Agent USB
 
+[![CI](https://github.com/jarohull-ai/pocket-agent-usb/actions/workflows/ci.yml/badge.svg)](https://github.com/jarohull-ai/pocket-agent-usb/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/github/license/jarohull-ai/pocket-agent-usb)](LICENSE)
+[![Platform: Linux](https://img.shields.io/badge/platform-Linux-blue?logo=linux&logoColor=white)](#quickstart)
+[![VRAM: 0 MB](https://img.shields.io/badge/VRAM-0%20MB-brightgreen)](#real-measured-benchmarks)
+[![RAM: ~2.1 GB @ 16K](https://img.shields.io/badge/RAM-~2.1%20GB%20%40%2016K-informational)](#real-measured-benchmarks)
+[![Stack: Goose + llama.cpp](https://img.shields.io/badge/stack-Goose%20%2B%20llama.cpp-orange)](#architecture)
+
 **A zero-VRAM, ~2 GB RAM, fully portable CLI AI agent (`Block Goose` + `llama.cpp` + `Qwen3.5-2B`) that lives and runs directly from a USB drive.**
 
 Plug it into your workstation to run a **second local agent in parallel** without touching your GPU — or plug it into an **older, low-RAM laptop with no GPU at all** and get a private, offline AI assistant in seconds with zero host installation.
